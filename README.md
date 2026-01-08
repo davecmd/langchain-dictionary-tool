@@ -31,19 +31,17 @@ dictionary_integration/
 ```
 ## 📦 Installation
 
-Install LangChain first:
-
-
-```bash
-pip install langchain
-```
-
-Ensure you also have:
+Install Dependencies first:
 
 ```bash
-pip install requests
+pip install langchain langchain-ollama requests
 ```
 
+You must have Ollama installed and running.
+For my demo at dictionary_integration/dictionary_agent_instance.py you need mistral 
+```
+ollama run mistral
+```
 
 ## 🔑 Setup: Environment Variable
 
@@ -63,6 +61,11 @@ setx MW_API_KEY "your_api_key_here"
 export MW_API_KEY="your_api_key_here"
 ```
 
+### Testing Demo
+
+```
+python dictionary_integration/dictionary_agent_instance.py
+```
 
 ## 📘 Example Outputs (using the tool's output specifically as AI agent responses depends on LLM model used)
 

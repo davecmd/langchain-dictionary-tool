@@ -7,13 +7,13 @@ from merriam_webster_tool import MerriamWebster
     1. Go to https://www.dictionaryapi.com/register/index and register an
        developer account with a key for the Collegiate Dictionary
     2. Get your API Key from https://www.dictionaryapi.com/account/my-keys
-    3. Save your API Key into MERRIAM_WEBSTER_API_KEY env variable
+    3. Save your API Key into MW_API_KEY env variable
 """
 MODEL_NAME = "mistral:latest"  # use the Mistral model
 MW_API_KEY = os.getenv("MW_API_KEY")
 
 if MW_API_KEY is None:
-    raise ValueError("API_KEY environment variable is not set.")
+    raise ValueError("MW_API_KEY environment variable is not set.")
 
 # LLM Used
 llm = ChatOllama(model="mistral",
