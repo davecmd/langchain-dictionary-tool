@@ -61,7 +61,7 @@ setx MW_API_KEY "your_api_key_here"
 export MW_API_KEY="your_api_key_here"
 ```
 
-### Testing Demo
+## Testing Demo
 
 ```
 python dictionary_integration/dictionary_agent_instance.py
@@ -69,7 +69,7 @@ python dictionary_integration/dictionary_agent_instance.py
 
 ## 📘 Example Outputs (using the tool's output specifically as AI agent responses depends on LLM model used)
 
-### 📗 When a word exists ( as response depends on LLM model used)
+### When a word exists ( as response depends on LLM model used)
 
 ```
 Definitions of 'ethereal':
