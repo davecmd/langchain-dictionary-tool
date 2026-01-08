@@ -98,7 +98,7 @@ No results found for 'asdasdasd'.
 
 ## 🧩 Tool API Details
 
-Your `MerriamWebster` tool is structured around these internal helper methods:
+The `MerriamWebster` tool is structured around these internal helper methods:
 
 * `_query_api(word)` — calls MW API and returns JSON
 * `_format_api_response(word, data)` — handles suggestions vs definitions
@@ -109,7 +109,7 @@ All formatting is designed for clarity and agent readability.
 
 ---
 
-## 🧪 Unit Testing
+## 🧪 Unit / Integration Testing
 
 The tool is tested with the standard python framework ```pytest```.
 
